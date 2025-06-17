@@ -2,6 +2,7 @@ Benvenuto nella Wiki di **KibCat**
 
 
 # 📘 Diario
+Storia del progetto e informazioni principali
 - [26 Maggio 2025](https://github.com/shini161/kibcat/wiki/2025%E2%80%9005%E2%80%9026)
 - [27 Maggio 2025](https://github.com/shini161/kibcat/wiki/2025%E2%80%9005%E2%80%9027)
 - [28 Maggio 2025](https://github.com/shini161/kibcat/wiki/2025%E2%80%9005%E2%80%9028)
