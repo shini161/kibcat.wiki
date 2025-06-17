@@ -7,7 +7,7 @@ Benvenuto nella Wiki di **KibCat**
 - [28 Maggio 2025](https://github.com/shini161/kibcat/wiki/2025%E2%80%9005%E2%80%9028)
 - [29 Maggio 2025](https://github.com/shini161/kibcat/wiki/2025%E2%80%9005%E2%80%9029)
 - [3 Giugno 2025](https://github.com/shini161/kibcat/wiki/2025%E2%80%9006%E2%80%9003)
-- [4, 5 Giugno 2025](https://github.com/shini161/kibcat/wiki/2025%E2%80%9006%E2%80%9004-to-2025%E2%80%9006%E2%80%9005)
+- [4/5 Giugno 2025](https://github.com/shini161/kibcat/wiki/2025%E2%80%9006%E2%80%9004-to-2025%E2%80%9006%E2%80%9005)
 - [6 Giugno 2025](https://github.com/shini161/kibcat/wiki/2025%E2%80%9006%E2%80%9006)
 - [7 Giugno 2025](https://github.com/shini161/kibcat/wiki/2025%E2%80%9006%E2%80%9007)
 - [10 Giugno 2025](https://github.com/shini161/kibcat/wiki/2025%E2%80%9006%E2%80%9010)
