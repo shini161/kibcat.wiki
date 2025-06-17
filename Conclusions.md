@@ -34,7 +34,7 @@ La struttura del form realizzata è composta da tre fasi principali:
 - **Conferma**: Questa fase si occupa di generare l'URL di Kibana a partire dai filtri validati in precedenza e chiedere all'utente se esso va bene o se cè bisogno di qualche modifica. Questa fase è stata riprogettata completamente da quella di default del cat in quanto esso mostra i risultati soltanto nella fase di `submit`, che in questo caso è stata rimossa in quanto non utile.
 
 ## UI
-![UI](/assets/new_ui.PNG)
+![UI](https://raw.githubusercontent.com/shini161/kibcat/refs/heads/main/assets/new_ui.PNG)
 La UI del cat è stata rivisitata in modo da essere più moderna e adatta alla presentazione.
 
 Per modificarla è stato creato un [`Dockerfile`](https://github.com/shini161/kibcat/blob/bc09356cc456ea8dcd6836e8de22c1200841d3a9/cc_docker_image/Dockerfile) che esegue uno script che si occupa di sostituire le parti interessate all'interno del container del cat.
