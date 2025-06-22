@@ -1,2 +1,3 @@
 Alcuni file potrebbero non corrispondere esattamente alle descrizioni a causa di cambiamenti eseguiti col tempo sulla repo.  
-In alcuni casi, semplici aggiornamenti e correzioni di bug sono stati eseguiti senza essere registrati nel changelog per ragioni di tempo. Consigliamo quindi di fare sempre riferimento all’implementazione corrente del codice disponibile nell’ultimo commit.
+In alcuni casi, semplici aggiornamenti e correzioni di bug sono stati eseguiti senza essere registrati nel changelog per ragioni di tempo.  
+Consigliamo quindi di fare sempre riferimento all’[implementazione corrente del codice disponibile nell’ultimo commit](https://github.com/shini161/kibcat/tree/main).
